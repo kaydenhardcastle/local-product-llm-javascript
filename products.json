@@ -1,0 +1,119 @@
+
+{
+  "store": {
+    "name": "Example Hardware Supply",
+    "currency": "USD"
+  },
+  "products": [
+    {
+      "product_id": "P001",
+      "name": "Claw Hammer",
+      "model_number": "HAM-1001",
+      "category": "Hammers",
+      "brand": "IronPro",
+      "description": "16 oz steel claw hammer with rubber grip.",
+      "price": 18.99,
+      "quantity_in_stock": 45,
+      "unit": "each"
+    },
+    {
+      "product_id": "P002",
+      "name": "Sledgehammer",
+      "model_number": "HAM-1002",
+      "category": "Hammers",
+      "brand": "IronPro",
+      "description": "8 lb heavy-duty sledgehammer.",
+      "price": 39.99,
+      "quantity_in_stock": 12,
+      "unit": "each"
+    },
+    {
+      "product_id": "P003",
+      "name": "Round Point Shovel",
+      "model_number": "SHV-2001",
+      "category": "Shovels",
+      "brand": "GroundMaster",
+      "description": "Steel round point digging shovel with wooden handle.",
+      "price": 24.99,
+      "quantity_in_stock": 30,
+      "unit": "each"
+    },
+    {
+      "product_id": "P004",
+      "name": "Square Point Shovel",
+      "model_number": "SHV-2002",
+      "category": "Shovels",
+      "brand": "GroundMaster",
+      "description": "Square point shovel for moving soil and gravel.",
+      "price": 27.99,
+      "quantity_in_stock": 22,
+      "unit": "each"
+    },
+    {
+      "product_id": "P005",
+      "name": "Garden Shovel",
+      "model_number": "SHV-2003",
+      "category": "Shovels",
+      "brand": "GreenWorks",
+      "description": "Compact garden shovel for planting and landscaping.",
+      "price": 14.99,
+      "quantity_in_stock": 50,
+      "unit": "each"
+    },
+    {
+      "product_id": "P006",
+      "name": "Cordless Drill",
+      "model_number": "DRL-3001",
+      "category": "Power Tools",
+      "brand": "ToolMaster",
+      "description": "20V cordless drill with variable speed.",
+      "price": 89.99,
+      "quantity_in_stock": 15,
+      "unit": "each"
+    },
+    {
+      "product_id": "P007",
+      "name": "Circular Saw",
+      "model_number": "SAW-3002",
+      "category": "Power Tools",
+      "brand": "ToolMaster",
+      "description": "7.25 inch circular saw with electric brake.",
+      "price": 119.99,
+      "quantity_in_stock": 8,
+      "unit": "each"
+    },
+    {
+      "product_id": "P008",
+      "name": "Adjustable Wrench",
+      "model_number": "WRN-4001",
+      "category": "Wrenches",
+      "brand": "IronPro",
+      "description": "10 inch adjustable steel wrench.",
+      "price": 16.49,
+      "quantity_in_stock": 35,
+      "unit": "each"
+    },
+    {
+      "product_id": "P009",
+      "name": "Tape Measure",
+      "model_number": "TAP-5001",
+      "category": "Measuring Tools",
+      "brand": "MeasureMax",
+      "description": "25 foot retractable tape measure.",
+      "price": 12.99,
+      "quantity_in_stock": 60,
+      "unit": "each"
+    },
+    {
+      "product_id": "P010",
+      "name": "Flathead Screwdriver",
+      "model_number": "SCR-6001",
+      "category": "Screwdrivers",
+      "brand": "IronPro",
+      "description": "6 inch flathead screwdriver with magnetic tip.",
+      "price": 7.99,
+      "quantity_in_stock": 75,
+      "unit": "each"
+    }
+  ]
+}

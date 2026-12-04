@@ -1,0 +1,13 @@
+{
+  "name": "local-javascript-llm",
+  "version": "1.0.0",
+  "description": "Local product assistant using Ollama (JavaScript port of local-product-LLM)",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
